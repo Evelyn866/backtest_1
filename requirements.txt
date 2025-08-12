@@ -4,4 +4,5 @@ numpy
 yfinance
 plotly
 statsmodels
-openxl
+openpyxl  
+scipy   
