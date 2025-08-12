@@ -1,10 +1,6 @@
 streamlit
 pandas
-numpy as np
+numpy
 yfinance
-plotly.graph_objects
 plotly
-make_subplots
-datetime
-timedelta
-statsmodels.api 
+statsmodels
